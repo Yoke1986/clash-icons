@@ -24,6 +24,7 @@
 | <img src="icons/Microsoft-HD.png" width="36" alt="微软 Microsoft · 备用"> | 微软 Microsoft · 备用 | [Microsoft-HD.png](icons/Microsoft-HD.png) | 1024 × 1024 | 1024px，官方四彩标志矢量渲染 |
 | <img src="icons/Speedtest-Rounded-HD.png" width="36" alt="Speedtest · 圆角"> | Speedtest · 圆角 | [Speedtest-Rounded-HD.png](icons/Speedtest-Rounded-HD.png) | 1024 × 1024 | 1024px 原始图案，透明圆角与币安一致 |
 | <img src="icons/TradingView.png" width="36" alt="TradingView · 备用"> | TradingView · 备用 | [TradingView.png](icons/TradingView.png) | 180 × 180 | 保留官方 180px 原图 |
+| <img src="icons/Vela-HD.png" width="36" alt="Vela"> | Vela | [Vela-HD.png](icons/Vela-HD.png) | 256 × 256 | Windows 客户端原版图标 |
 | <img src="icons/BattleNet.png" width="36" alt="暴雪战网"> | 暴雪战网 | [BattleNet.png](icons/BattleNet.png) | 196 × 196 | 保留官方 196px 原图 |
 
 ## Quantumult X 图标

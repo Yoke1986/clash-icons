@@ -3,6 +3,20 @@
   "qure_commit": "b16b260625f873266f6a6a9b88710132774997b8",
   "icons": [
     {
+      "file": "icons/Vela-HD.png",
+      "source_kind": "Windows desktop application icon resource",
+      "source_page": "https://www.luxalgo.com/desktop/",
+      "source_file": "vela.exe (LuxAlgo Vela Desktop 1.0.7, RT_ICON 7)",
+      "transformation": "Original PNG resource extracted byte for byte",
+      "bytes": 8743,
+      "dimensions": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sha256": "ebc17750ae400861242ddf2527e5c65c13b0c17e253bb112d71d89d7d9e9db7a"
+    },
+    {
       "file": "icons/Apple-Silver-QX.png",
       "source_kind": "Apple silver icon, downsampled for Quantumult X",
       "source_page": "https://www.apple.com/",

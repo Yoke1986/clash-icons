@@ -12,6 +12,7 @@
 | Google 官方 gstatic.com | Google-G.png | 原始品牌 PNG，地址详见 sources.json。 |
 | [Google Partner Marketing Hub](https://partnermarketinghub.withgoogle.com/brands/google/branding-guidelines/how-to-show-googles-brand/) | Google-G-Original.png | 官方公开下载的 GoogleG_FullColor_RGB.png，2820 × 2820，原始透明留白与文件内容保留。 |
 | [TradingView 官网](https://www.tradingview.com/) | TradingView.png | 官网公开的 180 × 180 Apple Touch Icon，原样保存。 |
+| [LuxAlgo Vela Windows 客户端](https://www.luxalgo.com/desktop/) | Vela-HD.png | 从 Vela Desktop 1.0.7 提取内置 256 × 256 PNG，原样保存。商标及图标权利归 LuxAlgo。 |
 | [Battle.net 官方下载页](https://download.battle.net/en-us/desktop) | BattleNet.png | 官方页面声明的 196 × 196 PNG 站点图标，原样保存。 |
 | [Binance 官方 iOS 应用](https://apps.apple.com/hk/app/id1436799971) | Binance-Rounded-HD.png 的原始图像 | Apple 图片 CDN 的 1024px PNG；应用发行方为 Binance Switzerland AG。 |
 | [Microsoft Learn](https://learn.microsoft.com/en-us/entra/identity-platform/howto-add-branding-in-apps) | Microsoft-Symbol.svg | 官方下载的四彩标志 SVG，原样保存。 |
