@@ -32,6 +32,16 @@
 | <img src="icons/WireGuard-HD.png" width="36" alt="WireGuard"> | WireGuard | [WireGuard-HD.png](icons/WireGuard-HD.png) | 1024 × 1024 | 官方 iOS 1024×1024 PNG 原样保存。 |
 | <img src="icons/Tailscale-HD.png" width="36" alt="Tailscale"> | Tailscale | [Tailscale-HD.png](icons/Tailscale-HD.png) | 768 × 768 | 官网 768×768 PNG 原样保存。 |
 
+## Stash 透明图标
+
+| 预览 | 用途 | 1024 × 1024 PNG | 说明 |
+| --- | --- | --- | --- |
+| <img src="icons/FlowerCloud-Transparent-HD.png" width="36" alt="花云"> | 花云 | [FlowerCloud-Transparent-HD.png](icons/FlowerCloud-Transparent-HD.png) | 官网 108×108 透明标志，等比置于 1024×1024 透明画布。 |
+| <img src="icons/MieLink-Transparent-HD.png" width="36" alt="羊圈"> | 羊圈 | [MieLink-Transparent-HD.png](icons/MieLink-Transparent-HD.png) | 从官网 660×660 登录图提取完整黑色羊头，保留白色面部。 |
+| <img src="icons/Cloudflare-Transparent-HD.png" width="36" alt="Cloudflare"> | Cloudflare | [Cloudflare-Transparent-HD.png](icons/Cloudflare-Transparent-HD.png) | 沿用官网双橙色云朵 SVG 的 1024×1024 透明导出。 |
+| <img src="icons/WireGuard-Transparent-HD.png" width="36" alt="WireGuard"> | WireGuard | [WireGuard-Transparent-HD.png](icons/WireGuard-Transparent-HD.png) | 保留官方应用的龙形前景路径，使用品牌红 #88171A 导出。 |
+| <img src="icons/Tailscale-Transparent-HD.png" width="36" alt="Tailscale"> | Tailscale | [Tailscale-Transparent-HD.png](icons/Tailscale-Transparent-HD.png) | 从官方媒体包黑色九点 SVG 导出，保留原有半透明点。 |
+
 ## Quantumult X 图标
 
 | 预览 | 用途 | 文件 | 尺寸（px） |

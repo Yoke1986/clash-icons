@@ -27,6 +27,16 @@
 | [WireGuard](https://github.com/WireGuard/wireguard-apple/tree/master/Sources/WireGuardApp/UI/iOS/Assets.xcassets/AppIcon.appiconset) | WireGuard-HD.png | 官方 iOS 1024×1024 PNG 原样保存。 商标及图标权利归相应权利人。 |
 | [Tailscale](https://tailscale.com/) | Tailscale-HD.png | 官网 768×768 PNG 原样保存。 商标及图标权利归相应权利人。 |
 
+## Stash 透明图标
+
+| 来源 | 文件 | 保存与处理 |
+| --- | --- | --- |
+| [花云](https://huacloud.dev/index.html) | FlowerCloud-Transparent-HD.png | 官网 108×108 透明标志，等比置于 1024×1024 透明画布。 |
+| [羊圈](https://www.mielink.cc/) | MieLink-Transparent-HD.png | 从官网 660×660 登录图提取完整黑色羊头，保留白色面部。 |
+| [Cloudflare](https://developers.cloudflare.com/) | Cloudflare-Transparent-HD.png | 沿用官网双橙色云朵 SVG 的 1024×1024 透明导出。 |
+| [WireGuard](https://github.com/WireGuard/wireguard-android/blob/master/ui/src/main/res/drawable/ic_launcher_foreground.xml) | WireGuard-Transparent-HD.png | 保留官方应用的龙形前景路径，使用品牌红 #88171A 导出。 [品牌红来源](https://www.wireguard.com/trademark-policy/) |
+| [Tailscale](https://tailscale.com/press) | Tailscale-Transparent-HD.png | 从官方媒体包黑色九点 SVG 导出，保留原有半透明点。 |
+
 ## 规格转换与自定义排版
 
 Apple-Silver.svg、Apple-Silver-HD.png 和 Apple-Silver-QX.png 采用 [Apple 官网](https://www.apple.com/) 顶部导航中的标志轮廓，使用自定义银白渐变和透明背景。QX 版由高清 PNG 缩为 144 × 144。Apple 标志归 Apple Inc. 所有。

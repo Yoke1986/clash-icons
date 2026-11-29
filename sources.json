@@ -3,6 +3,82 @@
   "qure_commit": "b16b260625f873266f6a6a9b88710132774997b8",
   "icons": [
     {
+      "file": "icons/FlowerCloud-Transparent-HD.png",
+      "source_kind": "FlowerCloud official site",
+      "source_page": "https://huacloud.dev/index.html",
+      "source_url": "https://huacloud.dev/assets/images/logo/logo.png",
+      "source_sha256": "a78de565ade7fb1480899431c280e42540586fe9d26eb9524df76bc6afa5d5af",
+      "transformation": "官网 108×108 透明标志，等比置于 1024×1024 透明画布。",
+      "bytes": 221202,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "sha256": "95a1d135264e94e1e8f6b2da606cd97b35985987a89892f8e48db90ecea12f43"
+    },
+    {
+      "file": "icons/MieLink-Transparent-HD.png",
+      "source_kind": "MieLink official login asset",
+      "source_page": "https://www.mielink.cc/",
+      "source_url": "https://www.mielink.cc/assets/auth-logo-7488b56fe1f4e0d46f968a41eb359dbe05efc1d142483d364f931a6a01eac458.png",
+      "source_sha256": "7488b56fe1f4e0d46f968a41eb359dbe05efc1d142483d364f931a6a01eac458",
+      "transformation": "从官网 660×660 登录图提取完整黑色羊头，保留白色面部。",
+      "bytes": 60368,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "sha256": "5250b60dbca15d57fa17043469ba9348c83fc39403f70169aff36a627195454e"
+    },
+    {
+      "file": "icons/Cloudflare-Transparent-HD.png",
+      "source_kind": "Cloudflare official developer documentation",
+      "source_page": "https://developers.cloudflare.com/",
+      "source_url": "https://developers.cloudflare.com/_astro/logo.te5VL_aD.svg",
+      "source_sha256": "ca5df5ab3c083f8eddcf588c7dc883861abd8650d2cb6937cf94fc112aed37a3",
+      "transformation": "沿用官网双橙色云朵 SVG 的 1024×1024 透明导出。",
+      "bytes": 20816,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "sha256": "5b72ff1f28aeb661553825bf14810336a716f4cfc68445f23684787f6951e138"
+    },
+    {
+      "file": "icons/WireGuard-Transparent-HD.png",
+      "source_kind": "WireGuard official Android launcher foreground",
+      "source_page": "https://github.com/WireGuard/wireguard-android/blob/master/ui/src/main/res/drawable/ic_launcher_foreground.xml",
+      "source_url": "https://raw.githubusercontent.com/WireGuard/wireguard-android/master/ui/src/main/res/drawable/ic_launcher_foreground.xml",
+      "source_sha256": "4dd4fb291af735221d37db0c60d10e550fa44e940f69325e892b609e1d437101",
+      "transformation": "保留官方应用的龙形前景路径，使用品牌红 #88171A 导出。",
+      "bytes": 40264,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "sha256": "22bfef5551f77f87b151aee8bb1b3365da7bc6f229ebfd74eb1c58aa1e72c753"
+    },
+    {
+      "file": "icons/Tailscale-Transparent-HD.png",
+      "source_kind": "Tailscale official brand toolkit",
+      "source_page": "https://tailscale.com/press",
+      "source_url": "https://cdn.sanity.io/files/w77i7m8x/production/a426ba5f63316745e108a18a6dbbfed6970752fd.zip?dl=",
+      "source_sha256": "f809040e6675344eafa6945ebcdbba83d1d9503ea12281c0db3f6c6952bada63",
+      "transformation": "从官方媒体包黑色九点 SVG 导出，保留原有半透明点。",
+      "bytes": 31881,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "sha256": "2da0db8f1ce8f2694078b8db81b04980347948ddcd77bb0992421cbc8a5bf04c",
+      "source_file": "Tailscale Logo/svg/Blk/Tailscale_icon_blk_rgb.svg"
+    },
+    {
       "file": "icons/FlowerCloud-HD.png",
       "source_kind": "FlowerCloud announcement channel",
       "source_page": "https://t.me/flower_cloud",
