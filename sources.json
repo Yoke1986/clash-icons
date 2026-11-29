@@ -3,6 +3,80 @@
   "qure_commit": "b16b260625f873266f6a6a9b88710132774997b8",
   "icons": [
     {
+      "file": "icons/FlowerCloud-HD.png",
+      "source_kind": "FlowerCloud announcement channel",
+      "source_page": "https://t.me/flower_cloud",
+      "source_sha256": "d1687288f7bc7fbc851841c224e43f6dabf1920af17608be5ec5ffa3b5557720",
+      "transformation": "320×320 公告频道头像等比放大。",
+      "bytes": 301162,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "sha256": "28bab566763c3c9eef4ba8b80e51295cdc6c9ddc3e713d3b55b3949f81b50d0a"
+    },
+    {
+      "file": "icons/MieLink-HD.png",
+      "source_kind": "MieLink official login asset",
+      "source_page": "https://www.mielink.cc/",
+      "source_sha256": "7488b56fe1f4e0d46f968a41eb359dbe05efc1d142483d364f931a6a01eac458",
+      "transformation": "从官网 660×660 登录图提取羊圈标志并等比放大。",
+      "bytes": 108702,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "sha256": "365ed40db4a04d9861df8e3bc8d1d0ea574eae302183136663413730908d149f",
+      "source_url": "https://www.mielink.cc/assets/auth-logo-7488b56fe1f4e0d46f968a41eb359dbe05efc1d142483d364f931a6a01eac458.png"
+    },
+    {
+      "file": "icons/Cloudflare-HD.png",
+      "source_kind": "Cloudflare official developer documentation",
+      "source_page": "https://developers.cloudflare.com/",
+      "source_sha256": "ca5df5ab3c083f8eddcf588c7dc883861abd8650d2cb6937cf94fc112aed37a3",
+      "transformation": "官网云朵 SVG 渲染为方形透明 PNG。",
+      "bytes": 20816,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "sha256": "5b72ff1f28aeb661553825bf14810336a716f4cfc68445f23684787f6951e138",
+      "source_url": "https://developers.cloudflare.com/_astro/logo.te5VL_aD.svg"
+    },
+    {
+      "file": "icons/WireGuard-HD.png",
+      "source_kind": "WireGuard official iOS application repository",
+      "source_page": "https://github.com/WireGuard/wireguard-apple/tree/master/Sources/WireGuardApp/UI/iOS/Assets.xcassets/AppIcon.appiconset",
+      "source_sha256": "4c4a7d100ab796ed83014a0857f11db3fe952e36ab546494cb8558ddbc15e575",
+      "transformation": "官方 iOS 1024×1024 PNG 原样保存。",
+      "bytes": 81773,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "mode": "RGBA",
+      "sha256": "4c4a7d100ab796ed83014a0857f11db3fe952e36ab546494cb8558ddbc15e575",
+      "source_url": "https://raw.githubusercontent.com/WireGuard/wireguard-apple/master/Sources/WireGuardApp/UI/iOS/Assets.xcassets/AppIcon.appiconset/wireguard_logo.png"
+    },
+    {
+      "file": "icons/Tailscale-HD.png",
+      "source_kind": "Tailscale official website",
+      "source_page": "https://tailscale.com/",
+      "source_sha256": "680570c9090b604450792f68ceed10beeb33a69c9bccc2a92e398564c7075a5c",
+      "transformation": "官网 768×768 PNG 原样保存。",
+      "bytes": 17645,
+      "dimensions": [
+        768,
+        768
+      ],
+      "mode": "RGBA",
+      "sha256": "680570c9090b604450792f68ceed10beeb33a69c9bccc2a92e398564c7075a5c",
+      "source_url": "https://tailscale.com/favicon.png"
+    },
+    {
       "file": "icons/Vela-HD.png",
       "source_kind": "Windows desktop application icon resource",
       "source_page": "https://www.luxalgo.com/desktop/",
