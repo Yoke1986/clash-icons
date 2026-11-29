@@ -26,11 +26,6 @@
 | <img src="icons/TradingView.png" width="36" alt="TradingView · 备用"> | TradingView · 备用 | [TradingView.png](icons/TradingView.png) | 180 × 180 | 保留官方 180px 原图 |
 | <img src="icons/Vela-HD.png" width="36" alt="Vela"> | Vela | [Vela-HD.png](icons/Vela-HD.png) | 256 × 256 | Windows 客户端原版图标 |
 | <img src="icons/BattleNet.png" width="36" alt="暴雪战网"> | 暴雪战网 | [BattleNet.png](icons/BattleNet.png) | 196 × 196 | 保留官方 196px 原图 |
-| <img src="icons/FlowerCloud-HD.png" width="36" alt="花云 FlowerCloud"> | 花云 FlowerCloud | [FlowerCloud-HD.png](icons/FlowerCloud-HD.png) | 1024 × 1024 | 320×320 公告频道头像等比放大。 |
-| <img src="icons/MieLink-HD.png" width="36" alt="羊圈 MieLink"> | 羊圈 MieLink | [MieLink-HD.png](icons/MieLink-HD.png) | 1024 × 1024 | 从官网 660×660 登录图提取羊圈标志并等比放大。 |
-| <img src="icons/Cloudflare-HD.png" width="36" alt="Cloudflare"> | Cloudflare | [Cloudflare-HD.png](icons/Cloudflare-HD.png) | 1024 × 1024 | 官网云朵 SVG 渲染为方形透明 PNG。 |
-| <img src="icons/WireGuard-HD.png" width="36" alt="WireGuard"> | WireGuard | [WireGuard-HD.png](icons/WireGuard-HD.png) | 1024 × 1024 | 官方 iOS 1024×1024 PNG 原样保存。 |
-| <img src="icons/Tailscale-HD.png" width="36" alt="Tailscale"> | Tailscale | [Tailscale-HD.png](icons/Tailscale-HD.png) | 768 × 768 | 官网 768×768 PNG 原样保存。 |
 
 ## Stash 透明图标
 
@@ -46,6 +41,11 @@
 
 | 预览 | 用途 | 文件 | 尺寸（px） |
 | --- | --- | --- | --- |
+| <img src="icons/FlowerCloud-Transparent-QX.png" width="36" alt="花云 · 透明"> | 花云 · 透明 | [FlowerCloud-Transparent-QX.png](icons/FlowerCloud-Transparent-QX.png) | 144 × 144 |
+| <img src="icons/MieLink-Transparent-QX.png" width="36" alt="羊圈 · 透明"> | 羊圈 · 透明 | [MieLink-Transparent-QX.png](icons/MieLink-Transparent-QX.png) | 144 × 144 |
+| <img src="icons/Cloudflare-Transparent-QX.png" width="36" alt="Cloudflare · 透明"> | Cloudflare · 透明 | [Cloudflare-Transparent-QX.png](icons/Cloudflare-Transparent-QX.png) | 144 × 144 |
+| <img src="icons/WireGuard-Transparent-QX.png" width="36" alt="WireGuard · 透明"> | WireGuard · 透明 | [WireGuard-Transparent-QX.png](icons/WireGuard-Transparent-QX.png) | 144 × 144 |
+| <img src="icons/Tailscale-Transparent-QX.png" width="36" alt="Tailscale · 透明"> | Tailscale · 透明 | [Tailscale-Transparent-QX.png](icons/Tailscale-Transparent-QX.png) | 144 × 144 |
 | <img src="icons/Apple-Silver-QX.png" width="36" alt="Apple · 银白标志"> | Apple · 银白标志 | [Apple-Silver-QX.png](icons/Apple-Silver-QX.png) | 144 × 144 |
 | <img src="icons/Global-Skeuomorphic-QX.png" width="36" alt="所有节点 · 拟物地球"> | 所有节点 · 拟物地球 | [Global-Skeuomorphic-QX.png](icons/Global-Skeuomorphic-QX.png) | 144 × 144 |
 | <img src="icons/Final-Clownfish-QX.png" width="36" alt="漏网之鱼 · 可爱小丑鱼"> | 漏网之鱼 · 可爱小丑鱼 | [Final-Clownfish-QX.png](icons/Final-Clownfish-QX.png) | 144 × 144 |

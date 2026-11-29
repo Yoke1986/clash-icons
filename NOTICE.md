@@ -21,13 +21,10 @@
 | [Meta 官方品牌资源](https://www.meta.com/brand/resources/meta/company-brand/) | Meta-Original.svg | 官方公司标志包中的正色 SVG，原样保存；归档文件路径和校验值记录在 sources.json。 |
 | [Instagram 官方品牌资源](https://www.meta.com/brand/resources/instagram/instagram-brand/) | Instagram-Original.png | 官方 Gradient Glyph 透明 PNG，5000 × 5000，原样保存。 |
 | [Muse 官网](https://muse.ai) | Muse-Transparent-Original.svg | 官网公开的蓝色渐变标志，原生透明背景；与原有白底 App Store 图标并列保留。 |
-| [花云 FlowerCloud](https://t.me/flower_cloud) | FlowerCloud-HD.png | 320×320 公告频道头像等比放大。 商标及图标权利归相应权利人。 |
-| [羊圈 MieLink](https://www.mielink.cc/) | MieLink-HD.png | 从官网 660×660 登录图提取羊圈标志并等比放大。 商标及图标权利归相应权利人。 |
-| [Cloudflare](https://developers.cloudflare.com/) | Cloudflare-HD.png | 官网云朵 SVG 渲染为方形透明 PNG。 商标及图标权利归相应权利人。 |
-| [WireGuard](https://github.com/WireGuard/wireguard-apple/tree/master/Sources/WireGuardApp/UI/iOS/Assets.xcassets/AppIcon.appiconset) | WireGuard-HD.png | 官方 iOS 1024×1024 PNG 原样保存。 商标及图标权利归相应权利人。 |
-| [Tailscale](https://tailscale.com/) | Tailscale-HD.png | 官网 768×768 PNG 原样保存。 商标及图标权利归相应权利人。 |
 
 ## Stash 透明图标
+
+五个透明图标同时提供 144 × 144 的 Quantumult X PNG，来源见下表。
 
 | 来源 | 文件 | 保存与处理 |
 | --- | --- | --- |
