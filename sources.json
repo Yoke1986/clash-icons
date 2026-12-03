@@ -1268,6 +1268,21 @@
         144
       ],
       "sha256": "1ff428e8f81e5b959cd7a1181f9f7279315e5d04de3b052886fc60834c28529d"
+    },
+    {
+      "file": "icons/World_Map.png",
+      "source_kind": "Koolson/Qure",
+      "source_page": "https://github.com/Koolson/Qure/blob/8a8c6aa6ddda48f0f0bd560f2f024a8cf636d73b/IconSet/Color/World_Map.png",
+      "source_url": "https://raw.githubusercontent.com/Koolson/Qure/8a8c6aa6ddda48f0f0bd560f2f024a8cf636d73b/IconSet/Color/World_Map.png",
+      "source_sha256": "89ba92da0157ef15154febe67abd87fbeca991c2fdb7df4a27114f0962e803bb",
+      "transformation": "原样保存，非商业资源共享，权利归原作者。",
+      "bytes": 9935,
+      "dimensions": [
+        144,
+        144
+      ],
+      "mode": "RGBA",
+      "sha256": "89ba92da0157ef15154febe67abd87fbeca991c2fdb7df4a27114f0962e803bb"
     }
   ]
 }
